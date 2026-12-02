@@ -1,6 +1,8 @@
 """领域服务注册表：通用资源路由按模块 key 分派到独立业务服务。"""
 from __future__ import annotations
 
+# 审批来源引用的共同解释与核验，被 replacement / approval / stamp 共用。
+from app.services import source_ref
 from app.services.base import BaseModuleService
 from app.services.contract import ContractService
 from app.services.clause_scanner import ClauseScannerService
